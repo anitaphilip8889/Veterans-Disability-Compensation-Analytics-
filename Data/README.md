@@ -18,7 +18,7 @@ FY2022 was excluded because the corresponding dataset was unavailable.
 ## Data Source
 U.S. Department of Veterans Affairs – Open Data.
 
-[Insert original dataset source URL here.]
+https://catalog.data.gov/?q=%20FY%202025%20disability%20compensation%20recipients%20&sort=relevance
 
 ## Data Preparation
 The datasets were combined and transformed using Power Query in Microsoft Power BI. Data preparation included handling missing values, standardizing fields, and preparing demographic and disability rating categories for analysis.
